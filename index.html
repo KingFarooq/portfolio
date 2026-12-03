@@ -373,6 +373,39 @@
             <p class="pub-note">To cite every version, use <a href="https://doi.org/10.5281/zenodo.24327567" target="_blank" rel="noopener">10.5281/zenodo.24327567</a>, which always resolves to the latest one. &copy; 2026 Farooq M. Anwar.</p>
           </aside>
         </div>
+        <div class="pub" style="margin-top:24px">
+          <article class="pub-main reveal">
+            <div class="pub-badges">
+              <span class="pub-badge open"><i class="fas fa-chalkboard-user"></i> Conference poster</span>
+              <span class="pub-badge">C-Day Fall 2026</span>
+              <span class="pub-badge">Undergraduate Research</span>
+              <span class="pub-badge">Presented Nov 20, 2026</span>
+            </div>
+            <h3 class="pub-title">Moving Object Segmentation in Driving Scenes Using 4D Gaussian Splatting</h3>
+            <p class="pub-authors">Ashton Mba &middot; <b>Farooq Anwar</b> &middot; Huy Ho &middot; Soomok Lee (advisor) &middot; Kennesaw State University</p>
+            <div class="pub-abs">
+              <h4>Abstract</h4>
+              <p>We present a track-level approach to moving-object segmentation in driving scenes. SAM2 provides instance tracks, and a Periodic Vibration Gaussian model (4D Gaussian Splatting) supplies velocity and depth. Aggregated velocity is combined with geometric free-space evidence to flag moving tracks, then a low-residual filter reduces false detections. Each track gets one motion decision, with no manual motion annotations. With shared hyperparameters, the method reaches mean F1 of 0.738 on Waymo and 0.842 on KITTI-MOT, and its masks improve reconstruction in four Gaussian Splatting methods.</p>
+            </div>
+            <ul class="pub-kw" aria-label="Keywords"><li>4D Gaussian Splatting</li><li>moving-object segmentation</li><li>SAM2</li><li>autonomous driving</li><li>Waymo</li><li>KITTI-MOT</li><li>dynamic masks</li></ul>
+            <div class="pub-actions">
+              <a class="btn primary" href="https://digitalcommons.kennesaw.edu/cday/Fall_2026/Undergraduate_Research/11" target="_blank" rel="noopener">View on Digital Commons <b>&nearr;</b></a>
+            </div>
+          </article>
+          <aside class="pub-side reveal delay-1">
+            <h3>Event details</h3>
+            <dl class="pub-meta">
+              <div><dt>Type</dt><dd>Conference poster</dd></div>
+              <div><dt>Event</dt><dd>KSU C-Day Computing Showcase</dd></div>
+              <div><dt>Track</dt><dd>Undergraduate Research</dd></div>
+              <div><dt>Date</dt><dd>November 20, 2026</dd></div>
+              <div><dt>Poster ID</dt><dd>5363-UR</dd></div>
+              <div><dt>Mean F1, Waymo</dt><dd>0.738</dd></div>
+              <div><dt>Mean F1, KITTI-MOT</dt><dd>0.842</dd></div>
+              <div><dt>Listed in</dt><dd><a href="https://digitalcommons.kennesaw.edu/cday/Fall_2026/Undergraduate_Research/11" target="_blank" rel="noopener">DigitalCommons@Kennesaw</a></dd></div>
+            </dl>
+          </aside>
+        </div>
       </div>
     </section>
 
@@ -460,6 +493,8 @@
                   <p>Graduated High School!</p>
                   <h3><a href="https://doi.org/10.5281/zenodo.24327568" target="_blank" rel="noopener">Published a Research Preprint <i class="fas fa-external-link-alt" style="font-size:0.7rem;"></i></a></h3>
                   <p>Published a preprint on multi-label road-marking recognition and traffic intervention on Zenodo.</p>
+                  <h3><a href="https://digitalcommons.kennesaw.edu/cday/Fall_2026/Undergraduate_Research/11" target="_blank" rel="noopener">Presented at KSU C-Day <i class="fas fa-external-link-alt" style="font-size:0.7rem;"></i></a></h3>
+                  <p>Presented a research poster on moving-object segmentation in driving scenes using 4D Gaussian Splatting at the Kennesaw State C-Day Computing Showcase.</p>
                 </div>
               </div>
             </div>
@@ -715,7 +750,7 @@
       document.addEventListener('keydown', e => {
         if (e.key.length !== 1 || e.ctrlKey || e.metaKey || e.altKey || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
         buf = (buf + e.key.toLowerCase()).slice(-9);
-        if (buf === 'cyberpunk') location.href = 'cyberpunk.html';
+        if (buf === 'cyberpunk') location.href = 'cyberpunk.html'; if (buf.endsWith('jarvis')) location.href = 'jarvis.html';
       });
     })();
   </script>
