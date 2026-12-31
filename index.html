@@ -581,5 +581,17 @@ addEventListener('pointerdown',e=>{const r=document.createElement('div');r.class
 </script><button id="up" aria-label="Back to top">↑</button>
 <style>#up{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:52px;height:52px;border-radius:50%;border:1px solid #5fe0d0;background:var(--ink);color:#fff;font-size:1.4rem;cursor:pointer;z-index:8;opacity:0;visibility:hidden;translate:0 20px;transition:.35s;box-shadow:0 8px 24px #2b50ff66}#up.show{opacity:1;visibility:visible;translate:0 0}#up:hover{background:var(--blue)}</style>
 <script>(()=>{const b=document.getElementById('up'),t=()=>b.classList.toggle('show',scrollY>500);addEventListener('scroll',t,{passive:true});t();b.onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})})()</script>
+<style>
+html,body{overflow-x:clip;max-width:100%}.container,.about-layout,.about-layout>*,.footer-content{min-width:0;max-width:100%}p,h2,h3,h4{overflow-wrap:break-word}
+@media(max-width:700px){
+main section,footer{width:90vw!important;padding:9vh 0;min-height:0}main section.hero{min-height:88vh}
+#dock{left:8px;right:8px;transform:none;max-width:none;top:calc(8px + env(safe-area-inset-top,0px))}#dock a{padding:10px}#dock .cmd{position:sticky;right:0;flex:0 0 auto;padding:10px 14px}
+.lede{font-size:1.3rem}.about-copy h2{font-size:3.4rem}.stat{width:130px;height:130px}.pub-meta{justify-content:center}.pub-meta>div{width:140px;height:140px}.pub-title{font-size:2rem}
+.big-project{margin-bottom:12vh}.years button{font-size:1.1rem;padding:10px 4px}.hero-actions .btn{flex:1 1 40%;text-align:center}
+#map text{font-size:24px}#up{width:44px;height:44px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}#profiles{grid-template-columns:1fr}
+dialog#cmd{max-height:88vh}#res{columns:2 140px}}
+</style>
+<script>addEventListener('scroll',()=>{const d=document.getElementById('dock'),a=d.querySelector('a.on');if(a&&a!==d.last){d.last=a;d.scrollTo({left:a.offsetLeft-d.clientWidth/3,behavior:'smooth'})}},{passive:true})</script>
+<script>if(matchMedia('(pointer:coarse)').matches)document.querySelector('#dock .cmd').textContent='Search'</script>
 </body>
 </html>
